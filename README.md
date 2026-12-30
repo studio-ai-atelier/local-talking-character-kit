@@ -4,7 +4,7 @@ Two ComfyUI workflows that turn a picture and a short voice sample into a video 
 
 The example face and voice were AI-generated with Grok Imagine; they are not a real person.
 
-<a href="media/demo_vertical.mp4"><img src="example_inputs/kit_demo_start_frame_9x16.png" alt="Demo video" width="320"></a>
+<a href="media/demo_vertical.mp4"><img src="media/demo_preview.webp" alt="Silent preview of the demo video" width="320"></a>
 
 - [Demo video](media/demo_vertical.mp4) (15 seconds, vertical)
 - [Walkthrough video](media/walkthrough.mp4) (67 seconds, goes through each group in the workflow)
